@@ -1,4 +1,4 @@
-from login_risk.models import RiskScore, Trend
+from login_risk.risk_score.models import RiskScore, Trend
 
 
 def score(ip: str, trend: Trend | None) -> RiskScore:
