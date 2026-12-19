@@ -13,17 +13,20 @@
 ├── src
 │   └── login_risk
 │       ├── __init__.py
-│       ├── login_trend
+│       ├── decision
 │       │   └── __init__.py
-│       ├── policy
-│       │   └── __init__.py
-│       └── risk_score
+│       └── detection
 │           ├── __init__.py
-│           ├── models.py
-│           └── score.py
+│           ├── login_trend
+│           │   └── __init__.py
+│           └── risk_score
+│               ├── __init__.py
+│               ├── models.py
+│               └── score.py
 └── tests
-    └── risk_score
-        └── test_score.py
+    └── detection
+        └── risk_score
+            └── test_score.py
 ```
 
 ## アーキテクチャ

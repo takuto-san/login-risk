@@ -1,4 +1,4 @@
-from login_risk.risk_score import RiskScore, Trend, score
+from login_risk.detection.risk_score import RiskScore, Trend, score
 
 
 def test_insufficient_history() -> None:
