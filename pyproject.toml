@@ -14,6 +14,7 @@ dev = ["pytest>=8"]
 
 [tool.setuptools.packages.find]
 where = ["src"]
+include = ["detection*", "decision*"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

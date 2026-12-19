@@ -10,18 +10,18 @@
 │   ├── architecture.html
 │   └── architecture.svg
 ├── src
-│   └── login_risk
+│   ├── decision
+│   │   ├── __init__.py
+│   │   └── policy
+│   │       └── __init__.py
+│   └── detection
 │       ├── __init__.py
-│       ├── decision
+│       ├── login_trend
 │       │   └── __init__.py
-│       └── detection
+│       └── risk_score
 │           ├── __init__.py
-│           ├── login_trend
-│           │   └── __init__.py
-│           └── risk_score
-│               ├── __init__.py
-│               ├── models.py
-│               └── score.py
+│           ├── models.py
+│           └── score.py
 └── tests
     └── detection
         └── risk_score
