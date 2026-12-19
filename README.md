@@ -1,7 +1,6 @@
 ## ディレクトリ構成
 
 ```text
-.
 ├── .dockerignore
 ├── .gitignore
 ├── Dockerfile
