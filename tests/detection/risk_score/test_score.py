@@ -1,4 +1,4 @@
-from detection.risk_score import RiskScore, Trend, score
+from detection.risk_score import Profile, RiskScore, score
 
 
 def test_insufficient_history() -> None:
@@ -9,24 +9,24 @@ def test_insufficient_history() -> None:
 
 
 def test_known_ip() -> None:
-    trend = Trend(
+    profile = Profile(
         account_id="u1",
         known_ips=frozenset({"192.0.2.10"}),
     )
 
-    assert score("192.0.2.10", trend) == RiskScore(
+    assert score("192.0.2.10", profile) == RiskScore(
         score=0,
         reason="known_ip",
     )
 
 
 def test_new_ip() -> None:
-    trend = Trend(
+    profile = Profile(
         account_id="u1",
         known_ips=frozenset({"192.0.2.10"}),
     )
 
-    assert score("203.0.113.10", trend) == RiskScore(
+    assert score("203.0.113.10", profile) == RiskScore(
         score=10,
         reason="new_ip",
     )

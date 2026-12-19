@@ -1,4 +1,4 @@
-from detection.risk_score.models import RiskScore, Trend
+from detection.risk_score.models import Profile, RiskScore
 from detection.risk_score.score import score
 
-__all__ = ["RiskScore", "Trend", "score"]
+__all__ = ["Profile", "RiskScore", "score"]

@@ -3,7 +3,7 @@ from typing import Literal
 
 
 @dataclass(frozen=True)
-class Trend:
+class Profile:
     account_id: str
     known_ips: frozenset[str]
 
